@@ -2,11 +2,11 @@ The touchpad (slider) runs in different operation modes. Mode settings affects t
 
 ### TP
 
-The firmware sends a touchpad signal with X-axis being the position of touch and Y-axis being a constant between the valid range of Y-axis.
+The firmware sends a touchpad signal with X-axis being the position of touch and Y-axis being a constant within the valid range of Y-axis.
 
 ### DPAD
 
-The firmware sends a D-Pad signal corresponding to the touch. The firmware maps the touchpad from leftmost to rightmost as D-Pad Up, Left, Right and Down. Eight-directional inputs are also possible by touching the corresponding region of the touchpad. Note that the firmware does not respond to invalid D-Pad states (i.e. Left-Right, Up-Down). The firmware resolves triples (e.g. Up-Left-Down) to a regular four-directional input, with invalid sub-state removed (in this case Up-Down).
+The firmware sends a D-Pad signal corresponding to the touch. The firmware maps the touchpad from leftmost to rightmost as D-Pad Up, Left, Right and Down. Eight-directional inputs are also possible by touching the corresponding region of the touchpad. Note that the firmware does not respond to invalid D-Pad states (i.e. Left-Right, Up-Down). If triple touches are physically possible on the touchpad, the firmware resolves such touches (e.g. Up-Left-Down) to a regular four-directional input, with invalid sub-state removed (in this case Up-Down).
 
 ### LR
 
