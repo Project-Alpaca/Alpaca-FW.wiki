@@ -20,4 +20,4 @@ Similar to TP mode but the touchpad also sends a touchpad click signal when at l
 
 ### TP+A
 
-Similar to TP mode but the touchpad also sends analog stick signals corresponding to how the touch points move.
+Similar to TP mode but the touchpad also sends analog stick signals corresponding to how the touch points move. The holding time for analog sticks are configurable via the `TP+A Hold Frm.` option in service menu.
