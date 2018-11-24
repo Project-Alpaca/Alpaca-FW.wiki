@@ -18,6 +18,14 @@ The firmware translates the touches as presses of LR buttons.
 
 Similar to TP mode but the firmware also sends a touchpad click signal when at least one touch point presents.
 
-### TP+A
+### TP+A (REMOVED)
+
+**Removed because it was a mess (and ATRF is better in every aspect)**
 
 Similar to TP mode but the firmware also sends analog stick signals corresponding to how the touch points move. The holding time for analog sticks are configurable via the `TP+A Hold Frm.` option in service menu. The holding time is represented in internal scanning cycles/frames.
+
+### ATRF
+
+By default the firmware sends an analog stick signal corresponds to the sliding direction. When the current note is a long slider note and the game sends a rumble signal to the firmware, the firmware releases the analog stick automatically and sends touchpad signal with two points that correspond to the position of touch. Note that the firmware currently only converts the left touch position and ignores the right touch position, which may change in the future.
+
+**IMPORTANT**: Controller Vibration in Customize->Game/Control Config must be enabled in order to make this mode behave as expected.
