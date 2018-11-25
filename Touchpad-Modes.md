@@ -28,4 +28,4 @@ Similar to TP mode but the firmware also sends analog stick signals correspondin
 
 By default the firmware sends an analog stick signal corresponds to the sliding direction. When the current note is a Chain Slide note and the game sends a rumble signal to the firmware, the firmware releases the analog stick automatically and sends touchpad signal with two points that correspond to the position of touch (shares the same X-axis position and have different Y-axis position). Note that the firmware currently only converts the left touch position and ignores the right touch position. This may change in the future.
 
-**IMPORTANT**: `Controller Vibration` and `Extended Slide Control->Touch Pad` in `Customize->Game/Control Config` must be enabled (which should be enabled by default) in order to make this mode behave as expected.
+**IMPORTANT**: `Controller Vibration` and `Extended Slide Control->Touch Pad` in `Customize->Game/Control Config` must be enabled (which should be enabled by default) in order to make this mode behave as expected. Also make sure the controller rumble is enabled on the PS4 side (via `Devices->Controllers->Enable Vibration`)
