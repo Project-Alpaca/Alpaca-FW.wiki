@@ -1,4 +1,4 @@
-The touchpad (slider) runs in different operation modes. Mode settings affects the behavior of touchpad. So far there are 5 supported operation modes for the touchpad: TP, DPAD, LR, TP+C and TP+A. They behave like follows:
+The touchpad (slider) runs in different operation modes. Mode settings affects the behavior of touchpad. So far there are 5 supported operation modes for the touchpad: TP, DPAD, LR, TP+C, <strike>TP+A</strike> and ATRF. They behave like follows:
 
 ### TP
 
@@ -26,6 +26,6 @@ Similar to TP mode but the firmware also sends analog stick signals correspondin
 
 ### ATRF
 
-By default the firmware sends an analog stick signal corresponds to the sliding direction. When the current note is a long slider note and the game sends a rumble signal to the firmware, the firmware releases the analog stick automatically and sends touchpad signal with two points that correspond to the position of touch. Note that the firmware currently only converts the left touch position and ignores the right touch position, which may change in the future.
+By default the firmware sends an analog stick signal corresponds to the sliding direction. When the current note is a Chain Slide note and the game sends a rumble signal to the firmware, the firmware releases the analog stick automatically and sends touchpad signal with two points that correspond to the position of touch (shares the same X-axis position and have different Y-axis position). Note that the firmware currently only converts the left touch position and ignores the right touch position. This may change in the future.
 
-**IMPORTANT**: Controller Vibration in Customize->Game/Control Config must be enabled in order to make this mode behave as expected.
+**IMPORTANT**: `Controller Vibration` and `Extended Slide Control->Touch Pad` in `Customize->Game/Control Config` must be enabled (which should be enabled by default) in order to make this mode behave as expected.
