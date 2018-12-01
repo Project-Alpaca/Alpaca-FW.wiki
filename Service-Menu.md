@@ -8,6 +8,8 @@ Moving the cursor: Turning the knob clockwise increments the cursor. Ditto count
 Select menu item: Press and release the knob quickly
 Back to previous menu/exit: Press, hold and release the knob for >0.5 second.
 
+## Menu items
+
 ### Button Test
 
 When selected, the LCD displayes the current button presses with an `X` mark.
