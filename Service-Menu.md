@@ -5,7 +5,9 @@ This page documents the entries and functionalities presented in the service men
 ## Navigation
 
 Moving the cursor: Turning the knob clockwise increments the cursor. Ditto counter-clockwise decrements ditto.
+
 Select menu item: Press and release the knob quickly
+
 Back to previous menu/exit: Press, hold and release the knob for >0.5 second.
 
 ## Menu items
