@@ -1,4 +1,4 @@
-The firmware features a service menu that allows various configuration and maintenance to be done directly on the controller side, without the need of a PC. It can be entered by pressing the knob down while plugging the USB cable into the USB output port.
+The firmware features a service menu that allows various configurations and maintenance tasks to be done directly on the controller side, without the need of a PC. It can be entered by pressing the knob down while plugging the USB cable into the USB output port.
 
 This page documents the entries and functionalities presented in the service menu.
 
