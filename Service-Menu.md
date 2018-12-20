@@ -62,6 +62,8 @@ Default: 20 segments
 
 Controls the maximum chain slide segments the slider can possibly fill. Value ranges from 1 and 20. Only works when the silder maps to the PS4 controller touchpad.
 
+The actual number of filled chain slide segments may vary due to input noises, delays and other factors.
+
 #### ATRF SegMult
 
 Default: 2
@@ -69,3 +71,41 @@ Default: 2
 Controls how many parallel points the firmware should use for the PS4 controller touchpad when the silder maps to the touchpad. Value is either single (1) or double (2) since the touchpad on the PS4 controller only supports two simultaneous touch points.
 
 When set this to 2, the maximum fillable chain slide segments doubles. For example, when `ATRF MaxSeg` is 16 and `ATRF SegMult` is 2, a swipe from one end of the slider to the opposite end fills `16 * 2 = 32` segments.
+
+### TP SysConf...
+
+Hardware-specific configurations for touchpad/slider.
+
+Entries vary among different slider hardware.
+
+(**TODO**: more details)
+
+### DS4 Redir.
+
+Default: N
+
+When enabled, the donor controller used for authentication can also be used to control the PS4.
+
+(**WARNING**: WIP feature, may break inputs from the controller.)
+
+### Show PerfCtr.
+
+Default: N
+
+When enabled, the firmware displays the number of output frames per second (on the top left of the LCD) and number of scans per second (on the top right of the LCD) at runtime.
+
+### Clear EEPROM
+
+Clear the contents stored in EEPROM and resets all settings to default.
+
+### Reboot...
+
+Reboot the controller.
+
+#### Main System
+
+Boot into controller mode.
+
+#### Bootloader
+
+Boot into Teensy Loader mode (on Teensy boards).
