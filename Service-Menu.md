@@ -86,7 +86,7 @@ Default: N
 
 When enabled, the donor controller used for authentication can also be used to control the PS4.
 
-(**WARNING**: WIP feature, may break inputs from the controller.)
+(**WARNING**: WIP feature, may break inputs from the main controller.)
 
 ### Show PerfCtr.
 
