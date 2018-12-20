@@ -48,7 +48,7 @@ Non-hardware-specific configurations for touchpad/slider.
 
 Sets the default mode of operation for slider. Note that turning the control knob at runtime can override the mode of operation set here *temporarily*.
 
-See [here](../Touchpad-Modes) for a list of modes.
+See [here](Touchpad-Modes) for a list of modes.
 
 #### ATRF Hold
 
