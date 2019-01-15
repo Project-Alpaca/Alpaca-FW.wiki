@@ -60,7 +60,7 @@ Sets the holding time, in number of scans, for analog sticks when the slider inp
 
 Default: 20 segments
 
-Controls the maximum chain slide segments the slider can possibly fill. Value ranges from 1 and 20. Only works when the silder maps to the PS4 controller touchpad.
+Controls the maximum chain slide segments the slider can possibly fill. Value ranges between 1 and 20. Only works when the silder maps to the PS4 controller touchpad.
 
 The actual number of filled chain slide segments may vary due to input noises, delays and other factors.
 
