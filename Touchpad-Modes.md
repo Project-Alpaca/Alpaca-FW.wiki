@@ -10,9 +10,7 @@ The firmware sends a D-Pad signal corresponding to the touch. The firmware maps 
 
 ### LR
 
-**This is not implemented at this moment**
-
-The firmware translates the touches as presses of LR buttons.
+The firmware translates the touches as presses of LR buttons. The firmware maps the touchpad from leftmost to rightmost as L1, L2, R2, R1. There are no restrictions on simultaneous presses. However, the touchpad implementation itself could limit the simultaneous key presses.
 
 ### TP+C
 
