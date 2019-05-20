@@ -92,7 +92,7 @@ When enabled, the donor controller used for authentication can also be used to c
 
 Default: N
 
-When enabled, the firmware displays the number of output frames per second (on the top left of the LCD) and number of scans per second (on the top right of the LCD) at runtime.
+When enabled, the firmware displays the number of output frames per second (left), number of scans per second (middle) and number of microseconds the firmware used to perform a single scan (right) at the top line of the LCD at runtime.
 
 ### Clear EEPROM
 
