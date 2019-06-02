@@ -30,4 +30,6 @@ By default the firmware sends an analog stick signal corresponds to the sliding 
 
 ### TTRF
 
-Works similar to ATRF, but does a direct touchpad passthrough (like in TP mode) when the current note is a normal slide note (single or pair).
+**Experimental**. Pure touchpad slide control had the history of having problematic guesture detection. However recent discovery shows that the result of the original experiment on this might be unreliable due to a bug in the old DS4 emulation code (fixed on dogtopus/teensy-cores@77c04dc02d72574cf11824713eca38e9a2ddd2ac). Although it is still unknown if the gesture detection on the touchpad is broken or not. Further verification needed.
+
+Works similar to ATRF, but does a direct touchpad passthrough (like in TP mode) when the current note is a normal slide note (single or pair). Has the advantage of having the correct empty sliding chime.
