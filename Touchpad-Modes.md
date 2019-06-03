@@ -25,13 +25,14 @@ Similar to TP mode but the firmware also sends analog stick signals correspondin
 ### ATRF
 
 Short for "Analog stick + Touchpad with Rumble Feedback".
+
 By default the firmware sends an analog stick signal corresponds to the sliding direction. When the current note is a Chain Slide note and the game sends a rumble signal to the firmware, the firmware releases the analog stick automatically and sends touchpad signal with two points that correspond to the position of touch (shares the same X-axis position and have different Y-axis position). Note that the firmware currently only converts the left touch position and ignores the right touch position. This may change in the future.
 
 **IMPORTANT**: `Controller Vibration` and `Extended Slide Control->Touch Pad` in `Customize->Game/Control Config` must be enabled (which should be enabled by default) in order to make this mode behave as expected. Also make sure the controller rumble is enabled on the PS4 side (via `Devices->Controllers->Enable Vibration`)
 
 ### TTRF
 
-**Experimental**. Pure touchpad slide control had the history of having problematic guesture detection. However recent discovery shows that the result of the original experiment on this might be unreliable due to a bug in the old DS4 emulation code (fixed on dogtopus/teensy-cores@77c04dc02d72574cf11824713eca38e9a2ddd2ac). Although it is still unknown if the gesture detection on the touchpad is broken or not. Further verification needed.
+**Experimental**. Pure touchpad slide control had the history of having problematic guesture detection. However recent discovery shows that the result of the original experiment on this might be unreliable due to a bug in the old DS4 emulation code (fixed on [dogtopus/teensy-cores@77c04dc](https://github.com/dogtopus/teensy-cores/commit/77c04dc02d72574cf11824713eca38e9a2ddd2ac)). Although it is still unknown if the gesture detection on the touchpad is broken or not. Further verification needed.
 
 Short for "Touchpad + Touchpad with Rumble Feedback".
 
