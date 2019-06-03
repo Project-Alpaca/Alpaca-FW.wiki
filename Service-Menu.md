@@ -56,13 +56,17 @@ Default: 24 scans
 
 Sets the holding time, in number of scans, for analog sticks when the slider inputs map to analog stick tilts. When the firmware detects the direction of swiping, the firmware sets the direction of analog stick tilts accordingly and releases when no further swipes are detected by the firmware and the holding time is exceeded.
 
+Currently used in ATRF mode only.
+
 #### ATRF MaxSeg
 
 Default: 20 segments
 
-Controls the maximum chain slide segments the slider can possibly fill. Value ranges between 1 and 20. Only works when the silder maps to the PS4 controller touchpad.
+Controls the maximum chain slide segments the slider can possibly fill. Value ranges between 1 and 20. Only works when the silder maps to the PS4 controller touchpad (aka. only applies to chain slides).
 
-The actual number of filled chain slide segments may vary due to input noises, delays and other factors.
+The actual number of filled chain slide segments may vary slightly due to input noises, delays and other factors.
+
+Used in both ATRF and TTRF modes.
 
 #### ATRF SegMult
 
@@ -71,6 +75,8 @@ Default: 2
 Controls how many parallel points the firmware should use for the PS4 controller touchpad when the silder maps to the touchpad. Value is either single (1) or double (2) since the touchpad on the PS4 controller only supports two simultaneous touch points.
 
 When set this to 2, the maximum fillable chain slide segments doubles. For example, when `ATRF MaxSeg` is 16 and `ATRF SegMult` is 2, a swipe from one end of the slider to the opposite end fills `16 * 2 = 32` segments.
+
+Used in both ATRF and TTRF modes.
 
 ### TP SysConf...
 
