@@ -32,7 +32,7 @@ By default the firmware sends an analog stick signal corresponds to the sliding 
 
 ### TTRF
 
-**Experimental**. Pure touchpad slide control had the history of having problematic guesture detection. However recent discovery shows that the result of the original experiment on this might be unreliable due to a bug in the old DS4 emulation code (fixed on [dogtopus/teensy-cores@77c04dc](https://github.com/dogtopus/teensy-cores/commit/77c04dc02d72574cf11824713eca38e9a2ddd2ac)). Although it is still unknown if the gesture detection on the touchpad is broken or not. Further verification needed.
+**Experimental**. Pure touchpad slide control had the history of having problematic guesture detection. However recent discovery shows that the result of the original experiment on this might be unreliable due to a bug in the old DS4 emulation code (fixed in [dogtopus/teensy-cores@77c04dc](https://github.com/dogtopus/teensy-cores/commit/77c04dc02d72574cf11824713eca38e9a2ddd2ac). Does not affect the new codebase i.e. RDS4Reboot). Although it is still unknown if the gesture detection on the touchpad is broken or not. Further verification needed.
 
 Short for "Touchpad + Touchpad with Rumble Feedback".
 
