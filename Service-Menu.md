@@ -62,7 +62,7 @@ Currently used in ATRF mode only.
 
 Default: 20 segments
 
-Controls the maximum chain slide segments the slider can possibly fill. Value ranges between 1 and 20. Only works when the silder maps to the PS4 controller touchpad (aka. only applies to chain slides).
+Controls the maximum chain slide segments the slider can possibly fill. Value ranges between 1 and 20. Only works when the silder maps to the PS4 controller touchpad (i.e. only applies to chain slides).
 
 The actual number of filled chain slide segments may vary slightly due to input noises, delays and other factors.
 
